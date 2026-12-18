@@ -64,4 +64,4 @@ From the repository root, install the notebook dependencies with `python -m pip 
 
 ## GitHub publication
 
-The local development history contains earlier raw data extracts. The `github-release` branch starts from a single clean commit containing the processed-data checkout. Publish the clean snapshot as the GitHub repository’s `main` branch. Keep the private development history separate. The companion framework can publish its `spr804-snapshot` tag to make the upstream revision referenced in `model/SNAPSHOT_COMMIT` directly browsable on GitHub.
+The local development history contains earlier raw data extracts. The `github-release` branch starts from a single clean commit containing the processed-data checkout. Publish the clean snapshot as the GitHub repository’s `main` branch. Keep the private development history separate. The study README links to the exact upstream revision recorded in `model/SNAPSHOT_COMMIT` and to the companion framework’s snapshot overview.
