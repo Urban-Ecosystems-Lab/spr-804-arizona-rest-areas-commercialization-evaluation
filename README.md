@@ -2,7 +2,7 @@
 
 This repository contains the Arizona case study workflows for Arizona Department of Transportation (ADOT) research project SPR 804, *Potential Revenue Generation Through the Commercialization of Arizona Rest Areas*. The study evaluated how Arizona rest areas could be commercialized if federal restrictions on commercial activity along Interstate rights-of-way were removed ([23 U.S.C. § 111](https://uscode.house.gov/us/usc/t23/s111/)). It estimated a range of outcomes for demand, parking utilization, consumer spending, and revenue, and conducted a 25-year revenue and profit analysis for representative rest areas.
 
-The study used a multifaceted approach combining national benchmarking, an Arizona rest area inventory, development of an integrated modeling framework, model estimation and calibration, and experiments on uncertainty and long-term financial performance. The framework integrates demand estimation with agent- and activity-based simulation to represent how passenger and truck travelers decide to stop, find parking, conduct activities, and spend during a visit. This repository includes the study's fixed simulation snapshot in `model/`. The companion [Rest Area Commercialization Evaluation](https://github.com/Urban-Ecosystems-Lab/rest-area-commercialization-evaluation) repository describes the reusable framework and its behavioral processes in more detail. The exact bundled source revision is [`2e65646`](https://github.com/Urban-Ecosystems-Lab/rest-area-commercialization-evaluation/tree/2e65646bf279783f8ea6cbd705500e288e4b515e), recorded in [`model/SNAPSHOT_COMMIT`](model/SNAPSHOT_COMMIT). The [snapshot overview](https://github.com/Urban-Ecosystems-Lab/rest-area-commercialization-evaluation/tree/spr804-snapshot) describes that version.
+The study used a multifaceted approach combining national benchmarking, an Arizona rest area inventory, development of an integrated modeling framework, model estimation and calibration, and experiments on uncertainty and long-term financial performance. The framework integrates demand estimation with agent- and activity-based simulation to represent how passenger and truck travelers decide to stop, find parking, conduct activities, and spend during a visit. This repository includes the study's fixed simulation snapshot in `model/`. The companion [Rest Area Commercialization Evaluation](https://github.com/Urban-Ecosystems-Lab/rest-area-commercialization-evaluation) repository describes the reusable framework and its behavioral processes in more detail. The exact bundled source revision is [`2e65646`](https://github.com/Urban-Ecosystems-Lab/rest-area-commercialization-evaluation/commit/2e65646bf279783f8ea6cbd705500e288e4b515e), recorded in [`model/SNAPSHOT_COMMIT`](model/SNAPSHOT_COMMIT). The [snapshot overview](https://github.com/Urban-Ecosystems-Lab/rest-area-commercialization-evaluation/tree/spr804-snapshot) describes that version.
 
 ## Study approach
 
@@ -64,7 +64,7 @@ The final report describes an exploratory analysis of **more than 800,000 scenar
 </p>
 <p align="center"><em>Figure 4. Average daily total consumer spending under full commercialization, by site and parking capacity.</em></p>
 
-The [uncertainty workflow](experiments/uncertainty_analysis/) includes scenario generation, chunked execution, and results analysis. The default notebook uses a bundled sample of 15,417 records from the archived results. Its statistics describe that sample. The current grid generator creates 580,608 cases, and its relationship to the larger set reported in the study has yet to be reconciled. Use the archived full results for full-study statistics.
+The [uncertainty workflow](experiments/uncertainty_analysis/) includes scenario generation, chunked execution, and results analysis. The default notebook uses a bundled sample of 15,417 records from the archived results. Its statistics describe that sample. The included grid generator defines 580,608 cases. Analysis of the full study requires the archived results.
 
 ### Long-term financial analysis
 
@@ -112,7 +112,7 @@ python -m pip install -r requirements-notebooks.txt
 
 Open a notebook, select the Python environment where the dependencies were installed, and choose **Run All**. The default notebooks use the bundled data. Stata is required to refit the capture-rate model. The [reproduction guide](docs/reproduction.md) describes the workflow order, optional full-result inputs, and verification limits.
 
-Run the standard Arizona simulation from the repository root with `python run_project.py`. The included study plan takes longer than a short demonstration. The [reproduction guide](docs/reproduction.md#github-publication) also explains how to publish the processed-data snapshot without the private development history.
+The standard Arizona simulation runs from the repository root with `python run_project.py`.
 
 ## Contact
 
