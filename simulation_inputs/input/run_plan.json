@@ -1,0 +1,102 @@
+{
+    "runs": [
+        {
+            "run_id": "Bouse_Wash_rest_oasis_full_high_utilization",
+            "rest_area_id": "Bouse_Wash",
+            "notes": "Full Rest Oasis commercialization with gas station, restaurant, convenience store, showers, 2x passenger and truck parking, high utilization, and $10M initial public capital cost.",
+            "simulation_days": 100,
+            "max_warmup_days": 30,
+            "random_seed": 200,
+            "n_iterations": 1,
+            "financial_strategy": {
+                "strategy_name": "rest_oasis_full_high_utilization",
+                "initial_budget": 0.0,
+                "initial_public_capital_cost": 10000000.0,
+                "capital_recovery_rate": 0.05,
+                "capital_recovery_years": 25,
+                "fuel_revenue_share_per_gallon": 0.08,
+                "nonfuel_gross_sales_share": 0.05,
+                "annual_sponsorship_payment": 0.0,
+                "annual_lease_payment": 0.0,
+                "oversight_admin_cost_daily": 250.0
+            },
+            "output_options": {
+                "include_travelers": false,
+                "include_activities": false,
+                "include_planned_activities": false,
+                "include_traffic": false,
+                "include_activity_load": false,
+                "include_demand_generation": false,
+                "include_population_generation": false,
+                "include_population_generation_traveler_records": false,
+                "include_population_generation_vehicle_records": false,
+                "include_entry_time_unsatisfied_demand": false
+            },
+            "scenario_schedule": [
+                {
+                    "start_day": 0,
+                    "scenario_id": "gas_station",
+                    "scope": "facility",
+                    "scenario_effect_multiplier": 1.5,
+                    "facility_ids": [
+                        "EB",
+                        "WB"
+                    ]
+                },
+                {
+                    "start_day": 0,
+                    "scenario_id": "restaurant",
+                    "scope": "facility",
+                    "scenario_effect_multiplier": 1.5,
+                    "facility_ids": [
+                        "EB",
+                        "WB"
+                    ]
+                },
+                {
+                    "start_day": 0,
+                    "scenario_id": "convenience_store",
+                    "scope": "facility",
+                    "scenario_effect_multiplier": 1.5,
+                    "facility_ids": [
+                        "EB",
+                        "WB"
+                    ]
+                },
+                {
+                    "start_day": 0,
+                    "scenario_id": "shower",
+                    "scope": "facility",
+                    "scenario_effect_multiplier": 1.5,
+                    "facility_ids": [
+                        "EB",
+                        "WB"
+                    ]
+                },
+                {
+                    "start_day": 1,
+                    "scenario_id": "passenger_parking_expansion_2_0x",
+                    "scope": "facility",
+                    "facility_ids": [
+                        "EB",
+                        "WB"
+                    ]
+                },
+                {
+                    "start_day": 1,
+                    "scenario_id": "truck_parking_expansion_2_0x",
+                    "scope": "facility",
+                    "facility_ids": [
+                        "EB",
+                        "WB"
+                    ]
+                },
+                {
+                    "start_day": 0,
+                    "scenario_id": "rest_oasis_om",
+                    "scope": "rest_area"
+                }
+            ]
+        }
+    ]
+}

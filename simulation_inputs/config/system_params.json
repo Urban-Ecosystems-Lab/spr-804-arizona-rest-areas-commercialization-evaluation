@@ -1,0 +1,78 @@
+{
+    "capture_rate": {
+        "coefficients": {
+            "Perceived_Parking_Avail": 1.0,
+            "tc_0_5mi": -0.1669987,
+            "TPAS": 0.2172581
+        }
+    },
+    "parking_availability_update": {
+        "passenger_utilization_to_availability_coefficient": 0.1,
+        "truck_utilization_to_availability_coefficient": 0.1
+    },
+    "unsatisfied_memory": {
+        "enabled": true,
+        "time_bin_minutes": 120,
+        "alpha_up": 2,
+        "alpha_down": 0.98,
+        "remove_fraction": 0.0,
+        "min_lost_count_to_update_memory": 4,
+        "shift_max_bins": 12,
+        "shift_loss_rate_threshold": 0.05,
+        "min_eligible_shift_bins": 3,
+        "parking_queue_max_wait_minutes": 15
+    },
+    "convergence": {
+        "enabled": true,
+        "max_warmup_days": 30,
+        "analysis_days": 0,
+        "stability_window_days": 5,
+        "lost_rate_absolute_tolerance": 0.015,
+        "lost_rate_relative_tolerance": 0.05,
+        "lost_rate_stability_epsilon": 0.01,
+        "truck_lost_rate_convergence_threshold": 0.05
+    },
+    "fuel": {
+        "gasoline_price_per_gallon": 4.49,
+        "diesel_price_per_gallon": 5.59
+    },
+    "Operations_Maintenance_Cost": {
+        "components": {
+            "water": {
+                "base_cost_daily": 4.30,
+                "unit_cost": 8.61,
+                "quantity_key": "water_1000_gallons_per_day"
+            },
+            "electricity": {
+                "base_cost_daily": 0.0,
+                "unit_cost": 0.1172,
+                "quantity_key": "electricity_kwh_per_day"
+            },
+            "waste_water": {
+                "base_cost_daily": 0.0,
+                "unit_cost": 8.05,
+                "quantity_key": "waste_water_1000_gallons_per_day"
+            },
+            "wifi": {
+                "base_cost_daily": 0.0,
+                "unit_cost": 2.14,
+                "quantity_key": "wifi_service_units_per_day"
+            },
+            "staff": {
+                "base_cost_daily": 0.0,
+                "unit_cost": 22.7,
+                "quantity_key": "staff_hours_per_day"
+            },
+            "trash": {
+                "base_cost_daily": 0.0,
+                "unit_cost": 7.0,
+                "quantity_key": "trash_service_units_per_day"
+            },
+            "maintenance": {
+                "base_cost_daily": 0.0,
+                "unit_cost": 1.0,
+                "quantity_key": "maintenance_service_dollars_per_day"
+            }
+        }
+    }
+}

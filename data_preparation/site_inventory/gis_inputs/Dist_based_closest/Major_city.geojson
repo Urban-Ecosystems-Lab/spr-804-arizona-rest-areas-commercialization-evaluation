@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.08925397001192,
+          33.572530919148527
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "OBJECTID_1": null,
+        "Name": "Phoenix",
+        "SHAPE_Leng": 5.1996280358746709,
+        "ORIG_FID": 78
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.87885521817691,
+          32.154077565982398
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "OBJECTID_1": null,
+        "Name": "Tucson",
+        "SHAPE_Leng": 3.6977509664488681,
+        "ORIG_FID": 87
+      }
+    }
+  ]
+}

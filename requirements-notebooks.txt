@@ -1,0 +1,7 @@
+-r model/requirements.txt
+geopandas
+ipykernel
+matplotlib
+openpyxl
+scikit-learn
+seaborn

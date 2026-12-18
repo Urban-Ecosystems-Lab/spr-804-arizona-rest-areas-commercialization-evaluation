@@ -1,0 +1,297 @@
+{
+  "gas_station": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "gas_station_available": true,
+      "capture_rate_bonuses": [
+        {
+          "source": "gas_station",
+          "agent_type": "passenger",
+          "base_bonus": 0.0689,
+          "required_activities": [
+            "gas_station"
+          ]
+        },
+        {
+          "source": "gas_station",
+          "agent_type": "truck",
+          "base_bonus": 0.0689,
+          "required_activities": [
+            "gas_station"
+          ]
+        }
+      ],
+      "activity_need_targets": {
+        "passenger": {
+          "fuel": {
+            "target_probability": 0.45
+          }
+        },
+        "truck": {
+          "fuel": {
+            "target_probability": 0.3
+          }
+        }
+      }
+    },
+    "rest_area_effects": {}
+  },
+  "restaurant": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "restaurant_available": true,
+      "capture_rate_bonuses": [
+        {
+          "source": "restaurant",
+          "agent_type": "passenger",
+          "base_bonus": 0.2426,
+          "required_activities": [
+            "restaurant"
+          ]
+        },
+        {
+          "source": "restaurant",
+          "agent_type": "truck",
+          "base_bonus": 0.2426,
+          "required_activities": [
+            "restaurant"
+          ]
+        }
+      ],
+      "activity_need_targets": {
+        "passenger": {
+          "eat_drink": {
+            "target_probability": 0.46
+          }
+        },
+        "truck": {
+          "eat_drink": {
+            "target_probability": 0.28
+          }
+        }
+      }
+    },
+    "rest_area_effects": {}
+  },
+  "micro_market": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "micro_market_available": true,
+      "capture_rate_bonuses": [
+        {
+          "source": "micro_market",
+          "agent_type": "passenger",
+          "base_bonus": 0.2426,
+          "required_activities": [
+            "micro_market"
+          ]
+        },
+        {
+          "source": "micro_market",
+          "agent_type": "truck",
+          "base_bonus": 0.2426,
+          "required_activities": [
+            "micro_market"
+          ]
+        }
+      ],
+      "activity_need_targets": {
+        "passenger": {
+          "eat_drink": {
+            "target_probability": 0.46
+          }
+        },
+        "truck": {
+          "eat_drink": {
+            "target_probability": 0.28
+          }
+        }
+      }
+    },
+    "rest_area_effects": {}
+  },
+  "convenience_store": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "convenience_store_available": true,
+      "capture_rate_bonuses": [
+        {
+          "source": "convenience_store",
+          "agent_type": "passenger",
+          "base_bonus": 0.0766,
+          "required_activities": [
+            "convenience_store"
+          ]
+        },
+        {
+          "source": "convenience_store",
+          "agent_type": "truck",
+          "base_bonus": 0.0766,
+          "required_activities": [
+            "convenience_store"
+          ]
+        }
+      ],
+      "activity_need_targets": {
+        "passenger": {
+          "eat_drink": {
+            "target_probability": 0.19
+          }
+        },
+        "truck": {
+          "eat_drink": {
+            "target_probability": 0.11
+          }
+        }
+      }
+    },
+    "rest_area_effects": {}
+  },
+  "shower": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "shower_available": true,
+      "capture_rate_bonuses": [
+        {
+          "source": "shower",
+          "agent_type": "truck",
+          "base_bonus": 0.0539,
+          "required_activities": [
+            "shower"
+          ]
+        }
+      ],
+      "activity_need_targets": {
+        "truck": {
+          "shower": {
+            "target_probability": 0.06
+          }
+        }
+      }
+    },
+    "rest_area_effects": {}
+  },
+  "tc_0_5mi_to_1": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "tc_0_5mi": 1
+    },
+    "rest_area_effects": {}
+  },
+  "passenger_parking_expansion_1_5x": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "parking_space_multipliers": {
+        "passenger_parking_spaces": 1.5
+      }
+    },
+    "rest_area_effects": {}
+  },
+  "passenger_parking_expansion_2_0x": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "parking_space_multipliers": {
+        "passenger_parking_spaces": 2.0
+      }
+    },
+    "rest_area_effects": {}
+  },
+  "truck_parking_expansion_1_5x": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "parking_space_multipliers": {
+        "truck_parking_spaces": 1.5
+      }
+    },
+    "rest_area_effects": {}
+  },
+  "truck_parking_expansion_2_0x": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "parking_space_multipliers": {
+        "truck_parking_spaces": 2.0
+      }
+    },
+    "rest_area_effects": {}
+  },
+  "capture_rate_adjustment_negative": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "capture_rate_adjustment": 0.5716
+    },
+    "rest_area_effects": {}
+  },
+  "capture_rate_adjustment_zero": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "capture_rate_adjustment": 1.0
+    },
+    "rest_area_effects": {}
+  },
+  "capture_rate_adjustment_positive": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "capture_rate_adjustment": 1.5835
+    },
+    "rest_area_effects": {}
+  },
+  "TPAS_to_1": {
+    "scope_default": "facility",
+    "facility_effects": {
+      "TPAS": 1
+    },
+    "rest_area_effects": {}
+  },
+  "rest_oasis_om": {
+    "scope_default": "rest_area",
+    "rest_area_effects": {
+      "water_1000_gallons_per_day": 7.50,
+      "electricity_kwh_per_day": 1650.00,
+      "waste_water_1000_gallons_per_day": 7.50,
+      "wifi_service_units_per_day": 1,
+      "staff_hours_per_day": 72,
+      "trash_service_units_per_day": 4,
+      "maintenance_service_dollars_per_day": 400
+    },
+    "facility_effects": {}
+  },
+  "rest_oasis_no_fuel_om": {
+    "scope_default": "rest_area",
+    "rest_area_effects": {
+      "water_1000_gallons_per_day": 7,
+      "electricity_kwh_per_day": 1650,
+      "waste_water_1000_gallons_per_day": 7,
+      "wifi_service_units_per_day": 1,
+      "staff_hours_per_day": 64,
+      "trash_service_units_per_day": 4,
+      "maintenance_service_dollars_per_day": 350
+    },
+    "facility_effects": {}
+  },
+  "rest_area_ppp_om": {
+    "scope_default": "rest_area",
+    "rest_area_effects": {
+      "water_1000_gallons_per_day": 0,
+      "electricity_kwh_per_day": 0,
+      "waste_water_1000_gallons_per_day": 0,
+      "wifi_service_units_per_day": 0,
+      "staff_hours_per_day": 0,
+      "trash_service_units_per_day": 0,
+      "maintenance_service_dollars_per_day": 0
+    },
+    "facility_effects": {}
+  },
+  "micro_market_rest_area_om": {
+    "scope_default": "rest_area",
+    "rest_area_effects": {
+      "water_1000_gallons_per_day": 3,
+      "electricity_kwh_per_day": 600,
+      "waste_water_1000_gallons_per_day": 3,
+      "wifi_service_units_per_day": 0,
+      "staff_hours_per_day": 32,
+      "trash_service_units_per_day": 2,
+      "maintenance_service_dollars_per_day": 170
+    },
+    "facility_effects": {}
+  }
+}

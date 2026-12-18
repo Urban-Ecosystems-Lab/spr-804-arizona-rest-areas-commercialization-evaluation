@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-111.6522784075745, 35.19817685914503] }, "properties": { "Name": "Flagstaff" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-111.81335601154227, 34.862866843657166] }, "properties": { "Name": "Sedona" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-111.85471563717068, 34.56303245181157] }, "properties": { "Name": "Camp Verde" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-112.11463209564451, 34.748641344696985] }, "properties": { "Name": "Jerome" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-112.07441725916779, 33.45018108213183] }, "properties": { "Name": "Phoenix" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-112.46282764646776, 34.54082660048432] }, "properties": { "Name": "Prescott" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-110.96697404522317, 32.25553355538726] }, "properties": { "Name": "Tucson" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-112.10893368454862, 36.13058994401161] }, "properties": { "Name": "Grand Canyon" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-111.7423199639507, 36.87920271261113] }, "properties": { "Name": "Vermillion Cliff" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-109.74737030709092, 34.994402515177484] }, "properties": { "Name": "Petrified Forest" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-111.48103305880264, 36.96944335076287] }, "properties": { "Name": "Lake Powell" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-111.48341206028178, 36.93805470074333] }, "properties": { "Name": "Glen Canyon" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-109.31027733840989, 36.12365577887941] }, "properties": { "Name": "Canyon De Chelly" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-110.24462827655599, 37.00916097535849] }, "properties": { "Name": "Monument Valley" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-111.38361789556409, 35.563802871387175] }, "properties": { "Name": "Wupatki National" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-111.5397447053393, 34.93675218848404] }, "properties": { "Name": "Coconino Forest" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-111.83012275299939, 34.61356880354856] }, "properties": { "Name": "Montezuma Castle" } }
+  ]
+}

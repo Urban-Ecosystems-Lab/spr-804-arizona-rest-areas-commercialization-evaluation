@@ -1,0 +1,407 @@
+{
+    "truck": {
+        "bathroom": {
+            "order": 1,
+            "probability": 0.54,
+            "activity_level": "individual",
+            "parking_required": true,
+            "options": {
+                "bathroom": {
+                    "weight": 1,
+                    "inside_building": true,
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 15,
+                        "min": 10,
+                        "max": 20
+                    }
+                }
+            }
+        },
+        "convenience_store": {
+            "order": 2,
+            "probability": 0.11,
+            "activity_level": "individual",
+            "parking_required": true,
+            "options": {
+                "convenience_store": {
+                    "weight": 1,
+                    "inside_building": true,
+                    "requires": {
+                        "convenience_store_available": true
+                    },
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 3.5,
+                        "min": 2,
+                        "max": 5
+                    },
+                    "spending": {
+                        "distribution": "lognormal",
+                        "mean": 7.3,
+                        "sigma": 0.3,
+                        "basis": "per_person"
+                    }
+                }
+            }
+        },
+        "fuel": {
+            "order": 3,
+            "probability": 0.3,
+            "activity_level": "joint",
+            "parking_required": false,
+            "options": {
+                "gas_station": {
+                    "weight": 1,
+                    "inside_building": false,
+                    "requires": {
+                        "gas_station_available": true
+                    },
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 12.5,
+                        "min": 8,
+                        "max": 17
+                    },
+                    "spending": {
+                        "type": "fuel",
+                        "fuel_type": "diesel",
+                        "gallons": {
+                            "distribution": "lognormal",
+                            "mean": 92,
+                            "sigma": 0.3,
+                            "max": 180
+                        },
+                        "basis": "per_vehicle"
+                    }
+                }
+            }
+        },
+        "stretch_walk": {
+            "order": 4,
+            "probability": 0.13,
+            "activity_level": "individual",
+            "parking_required": true,
+            "options": {
+                "stretch_walk": {
+                    "weight": 1,
+                    "inside_building": false,
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 7.5,
+                        "min": 5,
+                        "max": 10
+                    }
+                }
+            }
+        },
+        "eat_drink": {
+            "order": 5,
+            "probability": 0.09,
+            "activity_level": "joint",
+            "parking_required": true,
+            "options": {
+                "packed_food": {
+                    "weight": 9,
+                    "inside_building": true,
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 60,
+                        "min": 30,
+                        "max": 90
+                    }
+                },
+                "restaurant": {
+                    "weight": 28,
+                    "inside_building": true,
+                    "requires": {
+                        "restaurant_available": true
+                    },
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 60,
+                        "min": 30,
+                        "max": 90
+                    },
+                    "spending": {
+                        "distribution": "lognormal",
+                        "mean": 30,
+                        "sigma": 0.3,
+                        "basis": "per_person"
+                    }
+                },
+                "micro_market": {
+                    "weight": 28,
+                    "inside_building": true,
+                    "requires": {
+                        "micro_market_available": true
+                    },
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 60,
+                        "min": 30,
+                        "max": 90
+                    },
+                    "spending": {
+                        "distribution": "lognormal",
+                        "mean": 6.36,
+                        "sigma": 0.3,
+                        "basis": "per_person"
+                    }
+                }
+            }
+        },
+        "shower": {
+            "order": 6,
+            "probability": 0.06,
+            "activity_level": "joint",
+            "parking_required": true,
+            "options": {
+                "shower": {
+                    "weight": 1,
+                    "inside_building": true,
+                    "requires": {
+                        "shower_available": true
+                    },
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 37.5,
+                        "min": 25,
+                        "max": 50
+                    },
+                    "spending": {
+                        "distribution": "lognormal",
+                        "mean": 13,
+                        "sigma": 0.3,
+                        "basis": "per_person"
+                    }
+                }
+            }
+        },
+        "rest": {
+            "order": 7,
+            "probability": 0.1,
+            "activity_level": "joint",
+            "parking_required": true,
+            "options": {
+                "rest": {
+                    "weight": 1,
+                    "inside_building": false,
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 60,
+                        "min": 30,
+                        "max": 90
+                    }
+                }
+            }
+        },
+        "sleep": {
+            "order": 8,
+            "probability": 0.07,
+            "activity_level": "joint",
+            "parking_required": true,
+            "options": {
+                "sleep": {
+                    "weight": 1,
+                    "inside_building": false,
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 450,
+                        "min": 360,
+                        "max": 540
+                    }
+                }
+            }
+        }
+    },
+    "passenger": {
+        "bathroom": {
+            "order": 1,
+            "probability": 0.66,
+            "activity_level": "individual",
+            "parking_required": false,
+            "options": {
+                "bathroom": {
+                    "weight": 1,
+                    "inside_building": true,
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 15,
+                        "min": 10,
+                        "max": 20
+                    }
+                }
+            }
+        },
+        "convenience_store": {
+            "order": 2,
+            "probability": 0.19,
+            "activity_level": "individual",
+            "parking_required": false,
+            "options": {
+                "convenience_store": {
+                    "weight": 1,
+                    "inside_building": true,
+                    "requires": {
+                        "convenience_store_available": true
+                    },
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 3.5,
+                        "min": 2,
+                        "max": 5
+                    },
+                    "spending": {
+                        "distribution": "lognormal",
+                        "mean": 7.3,
+                        "sigma": 0.3,
+                        "basis": "per_person"
+                    }
+                }
+            }
+        },
+        "fuel": {
+            "order": 3,
+            "probability": 0.45,
+            "activity_level": "joint",
+            "parking_required": false,
+            "options": {
+                "gas_station": {
+                    "weight": 1,
+                    "inside_building": false,
+                    "requires": {
+                        "gas_station_available": true
+                    },
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 8,
+                        "min": 5,
+                        "max": 11
+                    },
+                    "spending": {
+                        "type": "fuel",
+                        "fuel_type": "gasoline",
+                        "gallons": {
+                            "distribution": "lognormal",
+                            "mean": 7.4,
+                            "sigma": 0.3,
+                            "max": 25
+                        },
+                        "basis": "per_vehicle"
+                    }
+                }
+            }
+        },
+        "information_maps": {
+            "order": 4,
+            "probability": 0.06,
+            "activity_level": "individual",
+            "parking_required": false,
+            "options": {
+                "information_maps": {
+                    "weight": 1,
+                    "inside_building": true,
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 15,
+                        "min": 10,
+                        "max": 20
+                    }
+                }
+            }
+        },
+        "stretch_walk": {
+            "order": 5,
+            "probability": 0.22,
+            "activity_level": "individual",
+            "parking_required": false,
+            "options": {
+                "stretch_walk": {
+                    "weight": 1,
+                    "inside_building": false,
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 7.5,
+                        "min": 5,
+                        "max": 10
+                    }
+                }
+            }
+        },
+        "eat_drink": {
+            "order": 6,
+            "probability": 0.14,
+            "activity_level": "joint",
+            "parking_required": true,
+            "options": {
+                "packed_food": {
+                    "weight": 14,
+                    "inside_building": true,
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 25,
+                        "min": 15,
+                        "max": 35
+                    }
+                },
+                "restaurant": {
+                    "weight": 46,
+                    "inside_building": true,
+                    "requires": {
+                        "restaurant_available": true
+                    },
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 25,
+                        "min": 15,
+                        "max": 35
+                    },
+                    "spending": {
+                        "distribution": "lognormal",
+                        "mean": 30,
+                        "sigma": 0.3,
+                        "basis": "per_person"
+                    }
+                },
+                "micro_market": {
+                    "weight": 46,
+                    "inside_building": true,
+                    "requires": {
+                        "micro_market_available": true
+                    },
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 25,
+                        "min": 15,
+                        "max": 35
+                    },
+                    "spending": {
+                        "distribution": "lognormal",
+                        "mean": 6.36,
+                        "sigma": 0.3,
+                        "basis": "per_person"
+                    }
+                }
+            }
+        },
+        "rest": {
+            "order": 7,
+            "probability": 0.1,
+            "activity_level": "joint",
+            "parking_required": true,
+            "options": {
+                "rest": {
+                    "weight": 1,
+                    "inside_building": false,
+                    "duration": {
+                        "distribution": "truncated_uniform",
+                        "mean": 15,
+                        "min": 10,
+                        "max": 20
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,351 @@
+{
+    "Bouse_Wash": {
+        "name": "Bouse_Wash",
+        "initial_budget": 0,
+        "water_1000_gallons_per_day": 2.74,
+        "electricity_kwh_per_day": 546.15,
+        "waste_water_1000_gallons_per_day": 2.74,
+        "wifi_service_units_per_day": 0,
+        "staff_hours_per_day": 24,
+        "trash_service_units_per_day": 2,
+        "maintenance_service_dollars_per_day": 149,
+        "facilities": {
+            "EB": {
+                "facility_name": "Bouse_Wash_EB",
+                "total_volume": 14258,
+                "truck_share": 0.24,
+                "passenger_vehicle_ratio": 0.63,
+                "passenger_parking_spaces": 42,
+                "truck_parking_spaces": 20,
+                "baseline_capture_rate": 0.073,
+                "truck_parking_spaces_availability": 0.33333333,
+                "car_parking_spaces_availability": 1.0,
+                "tc_0_5mi": 0,
+                "TPAS": 1,
+                "restaurant_available": false,
+                "ev_charging_available": false,
+                "gas_station_available": false,
+                "shower_available": false,
+                "capture_rate_multipliers": [],
+                "entry_time_distribution": {
+                    "passenger": {
+                        "type": "skewnorm",
+                        "a": 0.4,
+                        "loc": 800,
+                        "scale": 260,
+                        "amp": 2,
+                        "base": 0.43,
+                        "lower_bound": 0,
+                        "upper_bound": 1440
+                    },
+                    "truck": {
+                        "type": "piecewise_weights",
+                        "control_points": [
+                            {
+                                "minute": 40,
+                                "weight": 0.35
+                            },
+                            {
+                                "minute": 770,
+                                "weight": 0.5
+                            },
+                            {
+                                "minute": 800,
+                                "weight": 0.2
+                            },
+                            {
+                                "minute": 1400,
+                                "weight": 0.3
+                            }
+                        ]
+                    }
+                }
+            },
+            "WB": {
+                "facility_name": "Bouse_Wash_WB",
+                "total_volume": 13161,
+                "truck_share": 0.24,
+                "passenger_vehicle_ratio": 0.63,
+                "passenger_parking_spaces": 32,
+                "truck_parking_spaces": 20,
+                "baseline_capture_rate": 0.069,
+                "truck_parking_spaces_availability": 0.33333333,
+                "car_parking_spaces_availability": 1.0,
+                "tc_0_5mi": 0,
+                "TPAS": 1,
+                "restaurant_available": false,
+                "ev_charging_available": false,
+                "gas_station_available": false,
+                "shower_available": false,
+                "capture_rate_multipliers": [],
+                "activity_probability_multipliers": {
+                    "truck": {
+                        "sleep": 1,
+                        "rest": 1
+                    }
+                },
+                "activity_duration_multipliers": {
+                    "truck": {
+                        "sleep": 0.8,
+                        "rest": 0.8
+                    }
+                },
+                "entry_time_distribution": {
+                    "passenger": {
+                        "type": "skewnorm",
+                        "a": 2.5,
+                        "loc": 550,
+                        "scale": 366,
+                        "amp": 20,
+                        "base": 0.43,
+                        "lower_bound": 0,
+                        "upper_bound": 1440
+                    },
+                    "truck": {
+                        "type": "piecewise_weights",
+                        "control_points": [
+                            {
+                                "minute": 1400,
+                                "weight": 0.5
+                            },
+                            {
+                                "minute": 790,
+                                "weight": 0.95
+                            },
+                            {
+                                "minute": 793,
+                                "weight": 0.5
+                            },
+                            {
+                                "minute": 1320,
+                                "weight": 0.75
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    },
+    "Sacaton": {
+        "name": "Sacaton",
+        "initial_budget": 0,
+        "water_1000_gallons_per_day": 2.74,
+        "electricity_kwh_per_day": 546.15,
+        "waste_water_1000_gallons_per_day": 2.74,
+        "wifi_service_units_per_day": 0,
+        "staff_hours_per_day": 24,
+        "trash_service_units_per_day": 2,
+        "maintenance_service_dollars_per_day": 149,
+        "facilities": {
+            "EB": {
+                "facility_name": "Sacaton_EB",
+                "total_volume": 33346,
+                "truck_share": 0.07,
+                "passenger_vehicle_ratio": 0.68,
+                "passenger_parking_spaces": 56,
+                "truck_parking_spaces": 21,
+                "baseline_capture_rate": 0.038,
+                "truck_parking_spaces_availability": 0.33333333,
+                "car_parking_spaces_availability": 0.89393939,
+                "tc_0_5mi": 0,
+                "TPAS": 0,
+                "restaurant_available": false,
+                "ev_charging_available": false,
+                "gas_station_available": false,
+                "shower_available": false,
+                "capture_rate_multipliers": [],
+                "entry_time_distribution": {
+                    "passenger": {
+                        "type": "skewnorm",
+                        "a": 7,
+                        "loc": 430,
+                        "scale": 450,
+                        "amp": 2,
+                        "base": 0.43,
+                        "lower_bound": 0,
+                        "upper_bound": 1440
+                    },
+                    "truck": {
+                        "type": "piecewise_weights",
+                        "control_points": [
+                            {
+                                "minute": 40,
+                                "weight": 0.35
+                            },
+                            {
+                                "minute": 770,
+                                "weight": 0.5
+                            },
+                            {
+                                "minute": 800,
+                                "weight": 0.2
+                            },
+                            {
+                                "minute": 1400,
+                                "weight": 0.3
+                            }
+                        ]
+                    }
+                }
+            },
+            "WB": {
+                "facility_name": "Sacaton_WB",
+                "total_volume": 31549,
+                "truck_share": 0.07,
+                "passenger_vehicle_ratio": 0.73,
+                "passenger_parking_spaces": 44,
+                "truck_parking_spaces": 18,
+                "baseline_capture_rate": 0.037,
+                "truck_parking_spaces_availability": 0.33333333,
+                "car_parking_spaces_availability": 0.89393939,
+                "tc_0_5mi": 0,
+                "TPAS": 0,
+                "restaurant_available": false,
+                "ev_charging_available": false,
+                "gas_station_available": false,
+                "shower_available": false,
+                "capture_rate_multipliers": [],
+                "entry_time_distribution": {
+                    "passenger": {
+                        "type": "skewnorm",
+                        "a": 5,
+                        "loc": 400,
+                        "scale": 450,
+                        "amp": 2,
+                        "base": 0.43,
+                        "lower_bound": 0,
+                        "upper_bound": 1440
+                    },
+                    "truck": {
+                        "type": "piecewise_weights",
+                        "control_points": [
+                            {
+                                "minute": 40,
+                                "weight": 0.35
+                            },
+                            {
+                                "minute": 770,
+                                "weight": 0.5
+                            },
+                            {
+                                "minute": 800,
+                                "weight": 0.2
+                            },
+                            {
+                                "minute": 1400,
+                                "weight": 0.3
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    },
+    "Painted_Cliffs": {
+        "name": "Painted_Cliffs",
+        "initial_budget": 0,
+        "water_1000_gallons_per_day": 2.74,
+        "electricity_kwh_per_day": 546.15,
+        "waste_water_1000_gallons_per_day": 2.74,
+        "wifi_service_units_per_day": 0,
+        "staff_hours_per_day": 24,
+        "trash_service_units_per_day": 2,
+        "maintenance_service_dollars_per_day": 149,
+        "facilities": {
+            "Main": {
+                "facility_name": "Painted_Cliffs_Main",
+                "total_volume": 22044,
+                "truck_share": 0.43,
+                "passenger_vehicle_ratio": 0.69,
+                "passenger_parking_spaces": 34,
+                "truck_parking_spaces": 9,
+                "baseline_capture_rate": 0.029,
+                "truck_parking_spaces_availability": 0.0,
+                "car_parking_spaces_availability": 1.0,
+                "tc_0_5mi": 0,
+                "TPAS": 0,
+                "restaurant_available": false,
+                "ev_charging_available": false,
+                "gas_station_available": false,
+                "shower_available": false,
+                "capture_rate_multipliers": [],
+                "entry_time_distribution": {
+                    "passenger": {
+                        "type": "skewnorm",
+                        "a": 3.725,
+                        "loc": 545,
+                        "scale": 381.5,
+                        "amp": 6.5,
+                        "base": 0.43,
+                        "lower_bound": 0,
+                        "upper_bound": 1440
+                    },
+                    "truck": {
+                        "type": "piecewise_weights",
+                        "control_points": [
+                            {
+                                "minute": 1400,
+                                "weight": 0.5
+                            },
+                            {
+                                "minute": 790,
+                                "weight": 0.95
+                            },
+                            {
+                                "minute": 793,
+                                "weight": 0.5
+                            },
+                            {
+                                "minute": 1320,
+                                "weight": 0.75
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    },
+    "Hassayampa": {
+        "name": "Hassayampa",
+        "initial_budget": 0,
+        "water_1000_gallons_per_day": 2.74,
+        "electricity_kwh_per_day": 546.15,
+        "waste_water_1000_gallons_per_day": 2.74,
+        "wifi_service_units_per_day": 0,
+        "staff_hours_per_day": 24,
+        "trash_service_units_per_day": 2,
+        "maintenance_service_dollars_per_day": 149,
+        "facilities": {
+            "Main": {
+                "facility_name": "Hassayampa_Main",
+                "total_volume": 20137,
+                "truck_share": 0.16,
+                "passenger_vehicle_ratio": 1,
+                "passenger_parking_spaces": 27,
+                "truck_parking_spaces": 0,
+                "baseline_capture_rate": 0.037,
+                "truck_parking_spaces_availability": -0.6,
+                "car_parking_spaces_availability": 1.0,
+                "tc_0_5mi": 0,
+                "TPAS": 0,
+                "restaurant_available": false,
+                "ev_charging_available": false,
+                "gas_station_available": false,
+                "shower_available": false,
+                "capture_rate_multipliers": [],
+                "entry_time_distribution": {
+                    "passenger": {
+                        "type": "skewnorm",
+                        "a": 3.725,
+                        "loc": 545,
+                        "scale": 381.5,
+                        "amp": 6.5,
+                        "base": 0.43,
+                        "lower_bound": 0,
+                        "upper_bound": 1440
+                    }
+                }
+            }
+        }
+    }
+}

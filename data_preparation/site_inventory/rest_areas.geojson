@@ -1,0 +1,264 @@
+{
+    "type": "FeatureCollection",
+    "name": "rest_areas",
+    "crs": {
+        "type": "name",
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        }
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "0.71908072,5.87118102",
+                "Name": "Ehrenberg"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -114.477220026999987,
+                    33.611714876000065
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "319.7387404,323.3614509",
+                "Name": "Texas Canyon"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -110.073283337999953,
+                    32.063891822000073
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "383.1177389,391.5442489",
+                "Name": "San Simon"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -109.101441079999972,
+                    32.239473246000045
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "54.20682845,58.33360593",
+                "Name": "Sunset Point"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -112.137608109999974,
+                    34.163529170000061
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "98.89969983,104.60636548",
+                "Name": "McGuireville"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -111.781724837999946,
+                    34.66705187000008
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "128.3687142,131.86634418",
+                "Name": "Christensen"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -111.675449050999987,
+                    34.95580542700003
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "357.25536787,358.91674086",
+                "Name": "Painted Cliffs"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -109.060646960999975,
+                    35.34659195200004
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "79.20938923,87.79954985",
+                "Name": "Sentinel"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -113.281508079,
+                    32.845178952000026
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "20.37549012,25.42516237",
+                "Name": "Haviland"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -114.144536173999938,
+                    34.827978360000031
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "178.0420174,184.91043592",
+                "Name": "Parks"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -111.880314424999938,
+                    35.24692170000003
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "55.68236389,68.18899034",
+                "Name": "Mohawk"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -113.639367231999984,
+                    32.758965775000036
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "233.66444934,239.44861238",
+                "Name": "Meteor Crater"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -110.980414176999943,
+                    35.100156174000062
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "81.2443906,94.18157486",
+                "Name": "Burnt Well"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -113.040986505999967,
+                    33.515488080000068
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "45.38385695,53.97899002",
+                "Name": "Bouse Wash"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -113.687956435999979,
+                    33.618948131000025
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "30.06612093,34.95378747",
+                "Name": "Canoa Ranch"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -111.040988698999968,
+                    31.755582058000073
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "176.11461303,185.56843891",
+                "Name": "Sacaton"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -111.794043803999955,
+                    33.055307682000034
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "1111111111",
+                "Name": "Salt River Canyon"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -110.503387,
+                    33.797413
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "UniqueId": "22222222222",
+                "Name": "Hassayampa"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -112.674675,
+                    33.908691
+                ]
+            }
+        }
+    ]
+}

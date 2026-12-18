@@ -1,0 +1,92 @@
+{
+    "modal_split": {
+        "passenger_vehicle_occupancy": {
+            "values": [
+                1,
+                2,
+                3,
+                4,
+                5
+            ],
+            "probabilities": [
+                0.25776116,
+                0.22496692,
+                0.19634501,
+                0.17136457,
+                0.14956234
+            ]
+        }
+    },
+    "age_gender": {
+        "gender_probabilities": {
+            "male": 0.562,
+            "female": 0.438
+        },
+        "age_bins": {
+            "labels": [
+                "under_20",
+                "20_29",
+                "30_39",
+                "40_49",
+                "50_59",
+                "60_69",
+                "over_70"
+            ],
+            "ranges": {
+                "under_20": [
+                    16,
+                    19
+                ],
+                "20_29": [
+                    20,
+                    29
+                ],
+                "30_39": [
+                    30,
+                    39
+                ],
+                "40_49": [
+                    40,
+                    49
+                ],
+                "50_59": [
+                    50,
+                    59
+                ],
+                "60_69": [
+                    60,
+                    69
+                ],
+                "over_70": [
+                    70,
+                    85
+                ]
+            },
+            "male_probabilities": [
+                0.003,
+                0.11,
+                0.21,
+                0.34,
+                0.165,
+                0.135,
+                0.027
+            ],
+            "female_probabilities": [
+                0.004,
+                0.15,
+                0.235,
+                0.31,
+                0.145,
+                0.12,
+                0.036
+            ]
+        }
+    },
+    "trucker_behavior": {
+        "operator_type_probabilities": {
+            "independent": 0.111,
+            "company": 0.889
+        },
+        "parking_sign_usage_probability": 0.47
+    }
+}
